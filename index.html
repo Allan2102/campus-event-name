@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Event Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Event Hub</h1>
+        <p>Never miss a department update again.</p>
+    </header>
+
+    <main class="container">
+        <aside class="admin-panel">
+            <h2>Post an Event</h2>
+            <form id="add-event-form">
+                <label for="eventName">Event Name:</label>
+                <input type="text" id="eventName" required placeholder="e.g., Annual Tech Symposium">
+
+                <label for="department">Department:</label>
+                <select id="department" required>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="Electrical">Electrical</option>
+                    <option value="Civil">Civil</option>
+                    <option value="General">General / All Staff</option>
+                </select>
+
+                <label for="eventDate">Date:</label>
+                <input type="date" id="eventDate" required>
+
+                <label for="venue">Venue:</label>
+                <input type="text" id="venue" required placeholder="e.g., Main Auditorium">
+
+                <button type="submit">Publish Event</button>
+            </form>
+        </aside>
+
+        <section class="event-feed">
+            <div class="feed-header">
+                <h2>Event Feed</h2>
+                <div class="feed-controls">
+                    <button id="btn-upcoming" class="tab-btn active">Upcoming & Today</button>
+                    <button id="btn-past" class="tab-btn">Past Events</button>
+                </div>
+            </div>
+            
+            <div id="events-container">
+                <p>Loading events...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
